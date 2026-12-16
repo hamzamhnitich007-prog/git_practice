@@ -1,0 +1,6 @@
+git config --global user.name "Hamza" : this relates git with my name
+git config --global user.email "hamzamhnitich007@gmail.com" : relates git with my email
+git config --global --list : shows who the user and email is in git
+git init : simply creates a repositoey to start tracking the file 
+git status : simply show the status of the file tracked or not (not tracked yet)
+git add file.html : adds the file to staging area meaning that its tracked use (git add . (to add everything))
