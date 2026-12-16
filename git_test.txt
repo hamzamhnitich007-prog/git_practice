@@ -8,3 +8,20 @@ after this the file is tracked
 git commit -m 'first commit" : saves a version of the project
 git log : shows all the commits that has been done
 git diff : if we modified a file thats already commited this shows whats has changed
+git log --oneline : show the saves every commit is a save
+git remote add origin repository link : this simply tell git that the goal of the project is github
+git branch -M main : changes the name of the branch to main
+git push -u origin main : this uploads the commits to github
+git remote -v : show the link of the repository thats linked to my project
+git branch : shows the branches in my project
+git bracnh name : creates a new branch called name
+git switch name : switches me to that branch
+!!! what has been commited in a branch doesnt happen in other branches !!! 
+git merge name : this merges the two branches in one (i must be in main to perform it)
+git push origin branch-name : this uploades the branch to github
+git pull origin branch-name : simply this gets the changes happened to the branch in gitHub and put them on my local
+cd .. : takes you a step back in folders
+git clone link name_copy : simply gets whats in gitHub and then creates a copy of it in my pc (wont be created if its already exists or it has the same name)
+git log --oneline main..origin/main (shows the commits that are in gitHub and not in my local)
+git branch -d name (deletes the branch, i must be in a different branch to delete )
+ git reset --soft HEAD~1 : one commit backwords without putiing the files added out of staging
