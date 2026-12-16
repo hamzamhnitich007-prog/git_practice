@@ -4,3 +4,7 @@ git config --global --list : shows who the user and email is in git
 git init : simply creates a repositoey to start tracking the file 
 git status : simply show the status of the file tracked or not (not tracked yet)
 git add file.html : adds the file to staging area meaning that its tracked use (git add . (to add everything))
+after this the file is tracked
+git commit -m 'first commit" : saves a version of the project
+git log : shows all the commits that has been done
+git diff : if we modified a file thats already commited this shows whats has changed
